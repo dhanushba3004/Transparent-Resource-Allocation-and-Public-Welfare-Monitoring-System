@@ -1,0 +1,24 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+.login-page {
+    background: #f4f6f9;
+}
+
+.login-card {
+    border: none;
+    border-radius: 12px;
+}
+
+.login-card h2 {
+    font-weight: 600;
+}
+
+.form-control {
+    padding: 12px;
+}
+
+.btn {
+    padding: 12px;
+}
