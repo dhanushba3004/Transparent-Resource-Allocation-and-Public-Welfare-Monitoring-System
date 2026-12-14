@@ -159,3 +159,18 @@ GitHub: [@dhanushba3004](https://github.com/dhanushba3004)
 ---
 
 *This project demonstrates how web technologies, database management and analytical techniques can be combined to support more transparent and accountable public welfare administration.*
+
+## Application Screenshots
+
+### 1. Admin Dashboard
+![Admin Dashboard](admin-dashboard.png.png)
+
+### 2. Beneficiary Dashboard
+![Beneficiary Dashboard](beneficiary-dashboard.png.png)
+
+### 3. Public Analytics Dashboard
+![Public Analytics Dashboard](public-dashboard.png.png)
+
+### 4. Anomaly Detection
+![Anomaly Detection](anomaly-detection.png.png)
+
